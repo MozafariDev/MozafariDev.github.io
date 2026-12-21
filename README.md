@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mozafari.vercel.app">🌐 Website</a> •
+  <a href="https://mozafari.cv">🌐 Website</a> •
   <a href="https://mozafari.vercel.app/blog.html">📄 My blog</a> •
   <a href="https://github.com/MozafariDev">🐙 GitHub</a> •
   <a href="https://quera.org/profile/Taha.mz">💻 Quera</a>
@@ -49,11 +49,16 @@ MozafariDev.github.io/
 ├── galery.css
 ├── blog.html
 ├── blog.css
+├── Aov.css
 ├── fonts/
 ├── robots.txt
 ├── sitemap.xml
 ├── scripts/ 
 ├──     theme.js
+├──     script.js
+        ├── script-moduls/
+        ├── Typed.js
+        ├── AOV.js
 └── images/
 ```
 
@@ -70,11 +75,11 @@ Then open `index.html` in a modern browser.
 
 ## 🌐 Live Project
 
-**Personal website:** https://mozafari.vercel.app
+**Personal website:** https://mozafari.cv
 
 ## 📬 Contact & Profiles
 
-- **Website:** https://mozafari.vercel.app
+- **Website:** https://mozafari.cv
 - **GitHub:** https://github.com/MozafariDev
 - **Quera:** https://quera.org/profile/Taha.mz
 - **Telegram:** https://t.me/coldwar1960
