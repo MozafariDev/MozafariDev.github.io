@@ -3,25 +3,30 @@
   let text = document.querySelector(".about2");
   if (typeof Typed !== "undefined") {
     new Typed("#typed", {
-      strings: ["برنامه نویس", "دانش آموز", "کلاس هشتم", "عاشق لینوکس"],
-      typeSpeed: 150,
-      backSpeed: 90,
-      backDelay: 800,
-      startDelay: 400,
+      strings: ["برنامه نویس", "دانش آموز", "کلاس هشتم"],
+      typeSpeed: 190,
+      backSpeed: 80,
+      backDelay: 3000,
+      startDelay: 500,
       loop: true,
       showCursor: true,
       cursorChar: "|",
     });
   } else {
     console.log("Typed.js لود نشده است.");
-    text.innerHTML = ` `;
+    if (text) {
+      text.innerHTML = ` `;
+    }
   }
   AOS.init({
     duration: 800,
     once: true,
     offset: 100,
   });
-  document.getElementById("menuBtn").onclick = function () {
-    document.querySelector(".nav-buttons").classList.toggle("show");
-  };
+  const menuBtn = document.getElementById("menuBtn");
+  if (menuBtn) {
+    menuBtn.onclick = function () {
+      document.querySelector(".nav-buttons").classList.toggle("show");
+    };
+  }
 })();
