@@ -34,7 +34,7 @@ button,
 
 .about {
   letter-spacing: 2px;
-  font-size: 18px;
+  font-size: clamp(16px, 4vh, 24px);
   color: #354459;
 }
 
@@ -62,16 +62,9 @@ body {
   text-decoration: none;
 }
 
-.avatar {
-  width: 200px;
-  height: 200px;
-  border-radius: 50%;
-  margin: 0;
-}
-
 #avatar-img {
-  width: 220px;
-  height: 220px;
+  width: 300px;
+  height: 300px;
   border-radius: 40% 30% 70% 20%;
   margin: 0;
   border: 3px solid #ffc400;
@@ -85,7 +78,7 @@ h1 {
 
 .age {
   color: #555;
-  font-size: 20px;
+  font-size: 26px;
   margin-bottom: 10px;
 }
 
@@ -123,6 +116,11 @@ h2::before {
   flex-wrap: wrap;
   gap: 30px;
   margin-top: 30px;
+}
+
+.main-content h3,
+.main-content p {
+  font-size: 24px;
 }
 
 .skill {
@@ -183,7 +181,7 @@ h2::before {
 .project-card p {
   color: #555;
   margin-bottom: 15px;
-  font-size: 14px;
+  font-size: 18px;
   flex-wrap: wrap;
 }
 
@@ -205,6 +203,7 @@ h2::before {
   flex-basis: 150px;
   align-content: center;
   flex-shrink: 1;
+  font-size: 18px;
 }
 
 .links {
@@ -214,6 +213,7 @@ h2::before {
   margin-top: 30px;
   display: flex;
   flex-wrap: wrap;
+  font-size: 20px;
 }
 
 .link-btn {
@@ -242,7 +242,7 @@ footer {
   margin-top: 50px;
   padding-bottom: 20px;
   color: #666;
-  font-size: 14px;
+  font-size: 18px;
   background: #f7f7ec;
   border-radius: 10px;
   padding: 20px;
@@ -294,6 +294,7 @@ html {
   z-index: 10;
   padding-left: 30px;
   padding-right: 30px;
+  font-size: 20px;
 }
 .nav-buttons {
   gap: 50px;
@@ -344,6 +345,9 @@ html {
 
   .nav-buttons.show {
     display: flex;
+    min-height: 50vh;
+    align-content: space-around;
+    justify-content: space-around;
   }
 
   #skills {
