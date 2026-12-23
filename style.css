@@ -68,6 +68,7 @@ body {
   border-radius: 40% 30% 70% 20%;
   margin: 0;
   border: 3px solid #ffc400;
+  object-fit: inherit;
 }
 
 h1 {

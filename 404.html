@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#f5f4ef" />
+    <title>404 | Page Not Found - Taha Mozafari</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        background: #f5f4ef;
+        color: #171717;
+        font-family: Arial, sans-serif;
+        display: flex;
+        flex-direction: column;
+        padding: 30px 8%;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #dedbd2;
+        padding-bottom: 22px;
+      }
+
+      .logo {
+        font-size: 25px;
+        font-weight: 800;
+        letter-spacing: 1px;
+      }
+
+      .logo span {
+        color: #e5b72e;
+      }
+
+      .tag {
+        font-size: 11px;
+        letter-spacing: 2px;
+        color: #777;
+      }
+
+      main {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 70px;
+        max-width: 1000px;
+        width: 100%;
+        margin: 60px auto;
+      }
+
+      .content {
+        flex: 1;
+      }
+
+      .number {
+        color: #d6a51c;
+        font-size: clamp(65px, 10vw, 110px);
+        font-weight: 900;
+        line-height: 1;
+        margin-bottom: 20px;
+      }
+
+      h1 {
+        font-size: clamp(32px, 5vw, 48px);
+        margin-bottom: 15px;
+      }
+
+      .description {
+        color: #777;
+        line-height: 1.8;
+        max-width: 380px;
+        font-size: 15px;
+        margin-bottom: 30px;
+      }
+
+      .home-btn {
+        display: inline-block;
+        background: #e5b72e;
+        color: #171717;
+        text-decoration: none;
+        padding: 15px 24px;
+        border-radius: 5px;
+        font-weight: bold;
+        transition: background 0.2s;
+      }
+
+      .home-btn:hover {
+        background: #f0ca55;
+      }
+
+      .portrait {
+        width: 330px;
+        height: 420px;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 8px;
+      }
+
+      footer {
+        border-top: 1px solid #dedbd2;
+        padding-top: 20px;
+        text-align: center;
+        color: #888;
+        font-size: 11px;
+        letter-spacing: 1px;
+      }
+
+      @media (max-width: 700px) {
+        body {
+          padding: 22px 6%;
+        }
+
+        main {
+          flex-direction: column-reverse;
+          gap: 35px;
+          margin: 45px auto;
+          text-align: center;
+        }
+
+        .portrait {
+          width: min(100%, 270px);
+          height: 310px;
+        }
+
+        .description {
+          margin-left: auto;
+          margin-right: auto;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <div class="logo">TAHA<span>.</span></div>
+      <div class="tag">PERSONAL PORTFOLIO</div>
+    </header>
+
+    <main>
+      <section class="content">
+        <div class="number">404</div>
+        <h1>Oops! Page not found.</h1>
+
+        <p class="description">
+          The page you're looking for doesn't exist or may have been moved.
+          Let's get you back on track.
+        </p>
+
+        <a class="home-btn" href="index.html"> ← Back to Homepage </a>
+      </section>
+
+      <img
+        class="portrait"
+        src="images/Taha-Mozafari-Image.webp"
+        alt="Taha Mozafari"
+      />
+    </main>
+
+    <footer>© 2026 TAHA MOZAFARI · ALL RIGHTS RESERVED</footer>
+  </body>
+</html>
